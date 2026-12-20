@@ -1,0 +1,17 @@
+# Never commit malware samples, incident artifacts, or local reports.
+*.bin
+*.log
+*.reg
+*.bak
+*.copy
+*.zip
+*.rar
+*.pyc
+*.dmp
+incident-*
+sample-*
+
+# Outputs produced by the helper scripts
+audit-report.txt
+backup/
+cleanup-plan.json
