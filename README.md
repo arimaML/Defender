@@ -2,6 +2,8 @@
 
 **AI Agent Skill for Windows incident response and anti-RAT cleanup.**
 
+> **⚠️ Not a 100% guarantee / Не даёт 100% гарантии.** Defender is a defensive assistant, not a guarantee that a PC is clean. It can miss unknown, in-memory, kernel-level, or firmware-level compromise. An antivirus scan, AI audit, or in-place cleanup cannot replace a clean Windows installation from official media. Use at your own risk.
+
 Defender ("Защитник") is a defensive, read-only-first Agent Skill for investigating a Windows 10/11 PC after a stealer, RAT, fake game/anti-cheat verification, suspicious installer, or account theft. It guides an AI agent through evidence collection, persistence checks, safe cleanup with explicit consent, reboot verification, account recovery, and reporting.
 
 > **Not affiliated with Microsoft.** "Defender" is the name of this skill, not Microsoft Defender Antivirus. The skill audits Microsoft Defender settings but does not modify security products on its own.
@@ -137,7 +139,7 @@ The scripts do not download tools, upload samples, or need internet access. Gene
 - **Explicit consent.** Cleanup, deletion, security-setting changes, and driver removals require confirmation of the exact targets.
 - **Backups first.** Registry keys, service parameters, task XML, WMI objects, and other evidence are exported before removal.
 - **No blind driver deletion.** Valid WHQL/vendor signatures are not proof of safety, and a signed driver can be vulnerable; do not delete drivers based on a name alone.
-- **No "100% clean" claim without a clean reinstall.** A clean Windows installation from official media is the only reliable guarantee after a RAT/stealer; in-place cleanup can raise confidence but leaves residual risk.
+- **Not a 100% guarantee.** No tool, antivirus scanner, or AI can prove a PC is clean. A clean Windows installation from official media is the only reliable guarantee after a RAT/stealer; in-place cleanup can raise confidence but leaves residual risk.
 - **Not a replacement for antivirus or professional incident response.** It complements them. For business/managed machines, involve IT/EDR and follow policy.
 - **No credential collection.** Never share passwords, 2FA codes, session cookies, API keys, or seed phrases with the agent or with third parties.
 - **Use at your own risk.** The skill and scripts are provided "as is", without warranty of any kind, express or implied. You are responsible for reviewing commands, checking backups, and verifying the precise targets before allowing any cleanup.
