@@ -7,6 +7,8 @@ description: 'Use when the user says "Защитник", "Defender", "ратни
 
 Defender is a read-only-first defensive skill for Windows 10/11 systems that may be infected with a stealer, RAT, or stealth persistence. It helps an AI agent investigate the endpoint, report evidence, ask for consent, clean safely, verify after reboot, and secure the user's accounts.
 
+> **Not a 100% guarantee.** Defender cannot prove a PC is clean. It can miss unknown, in-memory, kernel-level, or firmware-level compromise. A clean Windows installation from official media is the only reliable guarantee after a RAT or stealer. Use at your own risk.
+
 **Scope:** Use only on Windows 10/11 systems you own or are explicitly authorized to inspect. For a managed, corporate, or shared PC, stop and escalate to IT/EDR. This skill is not a substitute for a clean Windows reinstall or professional incident response.
 
 ## When to use / Triggers
